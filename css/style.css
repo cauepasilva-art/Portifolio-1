@@ -1,0 +1,295 @@
+/* Configurações básicas da página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #F3EEE5;
+    color: #252321;
+    line-height: 1.6;
+}
+
+/* Cabeçalho e Menu */
+.cabecalho {
+    background-color: #F3EEE5;
+    padding: 20px 80px;
+    border-bottom: 1px solid #d4c5b9;
+}
+
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #642F3B;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+}
+
+.menu li {
+    margin-left: 25px;
+}
+
+.menu a {
+    color: #252321;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #642F3B;
+}
+
+/* Apresentação (Hero) */
+.hero {
+    padding: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #F3EEE5;
+}
+
+.hero-texto {
+    width: 55%;
+}
+
+.identificacao, .numero-secao {
+    color: #642F3B;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    color: #604536;
+    font-size: 48px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #642F3B;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+.hero p {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.hero-imagem {
+    width: 40%;
+}
+
+.hero-imagem img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border: 5px solid #FFFFFF;
+}
+
+/* Botão principal */
+.botao {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #642F3B;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.botao:hover {
+    background-color: #604536;
+}
+
+/* Seções Gerais */
+.secao {
+    padding: 70px 80px;
+}
+
+.secao h2 {
+    font-size: 34px;
+    color: #604536;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+.sobre, .repertorio, .contato {
+    background-color: #FFFFFF;
+}
+
+.formacao {
+    background-color: #F3EEE5;
+}
+
+.objetivos {
+    background-color: #E9E0D3;
+}
+
+/* Biografia */
+.biografia p {
+    margin-bottom: 18px;
+    max-width: 800px;
+}
+
+/* Formação */
+.card-formacao {
+    padding: 30px;
+    background-color: #FFFFFF;
+    border-left: 5px solid #642F3B;
+}
+
+.data {
+    color: #B69A69;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.card-formacao h3 {
+    color: #642F3B;
+    font-size: 22px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* Repertório */
+.introducao {
+    margin-bottom: 30px;
+}
+
+.grade-repertorio {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    width: 31%;
+    padding: 25px;
+    background-color: #F3EEE5;
+    border: 1px solid #d4c5b9;
+}
+
+.card span {
+    color: #B69A69;
+    font-size: 24px;
+}
+
+.card h3 {
+    color: #642F3B;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.compositores {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid #B69A69;
+}
+
+.compositores h3 {
+    color: #604536;
+    margin-bottom: 15px;
+}
+
+.compositores ul {
+    padding-left: 20px;
+}
+
+.compositores li {
+    margin-bottom: 8px;
+}
+
+/* Objetivos */
+.objetivo-conteudo {
+    display: flex;
+    justify-content: space-between;
+}
+
+.objetivo-conteudo article {
+    width: 48%;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border-bottom: 3px solid #642F3B;
+}
+
+.objetivo-conteudo h3 {
+    color: #642F3B;
+    margin-bottom: 15px;
+}
+
+/* Contato */
+.contato p {
+    margin-bottom: 20px;
+}
+
+/* Rodapé */
+.rodape {
+    padding: 40px;
+    text-align: center;
+    background-color: #642F3B;
+    color: #FFFFFF;
+}
+
+.rodape p {
+    margin-bottom: 10px;
+}
+
+.botao-imprimir {
+    padding: 10px 20px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #B69A69;
+    color: #FFFFFF;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.botao-imprimir:hover {
+    background-color: #604536;
+}
+
+.creditos {
+    font-size: 12px;
+    color: #E9E0D3;
+}
+
+/* Celular / Telas menores */
+@media (max-width: 800px) {
+    .cabecalho, .hero, .secao {
+        padding: 30px 20px;
+    }
+
+    .navegacao, .hero, .grade-repertorio, .objetivo-conteudo {
+        flex-direction: column;
+    }
+
+    .menu {
+        margin-top: 15px;
+    }
+
+    .menu li {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .hero-texto, .hero-imagem, .card, .objetivo-conteudo article {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
